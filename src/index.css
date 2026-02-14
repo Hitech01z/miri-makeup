@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --nude: #F5EDE6;
+  --blush: #E8CFC4;
+  --cream: #FBF7F2;
+  --gold: #C6A75E;
+  --dark: #2A2A2A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--cream);
+  color: var(--dark);
+}
+.luxury-btn {
+  padding: 1rem 2rem;
+  background-color: #d4af37;
+  color: white;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+}
